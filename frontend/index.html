@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canvas Animator</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="my-canvas" width="1920" height="1080"></canvas>
+    <div class="tools">
+      <div class="tools-1" id="tools-1">
+        <button class="mode-button" id="mode-button">Modo Grabación OFF</button>
+        <button class="record-button" id="record-button">Grabar</button>
+        <button class="play-button" id="play-button">PLAY</button>
+      </div>
+      <div class="tools-2">
+        <div>Frame: <span id="frame-counter">0</span></div>
+        <div>Seconds: <span id="seconds-counter">0</span>s</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
